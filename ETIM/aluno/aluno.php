@@ -10,7 +10,7 @@ $cpf = $_POST['cpf'];
 
 
 
-if (!$nome || !$email || !$rm || !$cpf){
+if (isset ($_POST['nome']) || isset ($_POST['email']) || isset ($_POST['rm']) || isset ($_POST['cpf'])){
 
     echo "<script>alert('digite todos os campos')</script>";
 
